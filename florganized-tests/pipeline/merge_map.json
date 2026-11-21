@@ -1,0 +1,117 @@
+{
+ "merge": {
+  "antikal klassik": "antikal classic kalkreiniger spray",
+  "bref power reiniger gegen fett und eingebranntes": "bref power spray gegen fett und eingebranntes",
+  "denkmit vollwaschmittel aktiv cups": "denkmit vollwaschmittel 3 in 1 aktivcaps",
+  "denkmit vollwaschmittel ultrasensitiv": "denkmit vollwaschmittel ultra sensitiv",
+  "denkmit pro climate colorwaschmittel konzentrat": "denkmit proklima colorwaschmittel flussig",
+  "domol voll waschmittel aktiv": "domol vollwaschmittel pulver",
+  "domol flussigwaschmittel caps": "domol colorwaschmittel caps 3in1",
+  "dr beckmann waschmittelblatter universal magic leaves": "dr beckmann magic leaves universal waschmittelblatter",
+  "dr beckmann waschmittelblatter": "dr beckmann colorwaschmittel blatter mit extra waschkraft",
+  "ecofreude colorwaschmittel pulver": "ecofreude colorwaschpulver",
+  "ecofreude kolorwaschmittel pulver": "ecofreude colorwaschpulver",
+  "ecofreude spultabs": "ecofreude spulmaschinentabs",
+  "ecofreude vollwaschpulver": "ecofreude vollwaschmittel pulver",
+  "ecover colorwaschmittel": "ecover waschpulver color",
+  "ecover colorwaschpulver": "ecover waschpulver color",
+  "finish powerball ultimate tabs": "finish ultimate tabs",
+  "formil vollwaschmittel pulver weisswasche": "formil vollwaschmittel pulver",
+  "frosch citrus voll waschpulver": "frosch zitrus waschpulver",
+  "frosch citrus waschpulver": "frosch zitrus waschpulver",
+  "frosch fett entferner grapefruit": "frosch grapefruit fettreiniger",
+  "frosch sensitiv universal waschpulver": "frosch sensitiv waschpulver",
+  "frosch sensitiv waschpulver aloe vera": "frosch sensitiv waschpulver",
+  "lenor aprilfrisch vollwaschpulver": "lenor aprilfrisch pulver",
+  "lenor aprilfrisch waschpulver": "lenor aprilfrisch pulver",
+  "lenor sensitiv pulver": "lenor sensitiv waschpulver",
+  "persil mega perls": "persil universal megaperls",
+  "persil color pulver tiefenrein excellence": "persil color pulver",
+  "perwoll": "perwoll feinwaschmittel",
+  "sagrotan badreiniger": "sagrotan bad reiniger 2in1 activ botanic"
+ },
+ "rename": {
+  "denkmit denk mit vollwaschmittel premium": {
+   "brand": "Denkmit",
+   "name": "Denkmit Vollwaschmittel Premium",
+   "category": "Vollwaschmittel"
+  },
+  "fairy spulmaschinentabs name unsicher verhort als feritaps": {
+   "brand": "Fairy",
+   "name": "Fairy Spülmaschinentabs",
+   "category": "Spülmaschinentabs",
+   "form": "Tabs"
+  },
+  "lidl spulmaschinentabs name unbekannt": {
+   "brand": "Lidl",
+   "name": "Lidl Spülmaschinentabs",
+   "category": "Spülmaschinentabs",
+   "form": "Tabs"
+  },
+  "w5 lidl w5 allzweckreiniger": {
+   "brand": "W5",
+   "name": "W5 Allzweckreiniger",
+   "category": "Allzweckreiniger"
+  },
+  "rossmann allzweckreiniger fruhlingsbrise": {
+   "brand": "Rossmann",
+   "name": "Rossmann Allzweckreiniger Frühlingsbrise",
+   "category": "Allzweckreiniger"
+  },
+  "power badreiniger rossmann": {
+   "brand": "Rossmann",
+   "name": "Rossmann Power Badreiniger",
+   "category": "Badreiniger"
+  },
+  "dm spulmaschinenpulver": {
+   "brand": "dm",
+   "name": "dm Spülmaschinenpulver",
+   "category": "Spülmaschinentabs",
+   "form": "Pulver"
+  },
+  "spulmaschinenreiniger tabs ohne extra spulgang": {
+   "name": "Spülmaschinenreiniger-Tabs",
+   "category": "Spülmaschinentabs",
+   "form": "Tabs",
+   "brand": null
+  },
+  "ecover waschpulver color": {
+   "brand": "Ecover",
+   "name": "Ecover Colorwaschpulver",
+   "category": "Colorwaschmittel",
+   "form": "Pulver"
+  },
+  "lenor aprilfrisch pulver": {
+   "brand": "Lenor",
+   "name": "Lenor Aprilfrisch Vollwaschpulver",
+   "category": "Vollwaschmittel",
+   "form": "Pulver"
+  },
+  "weisser riese megaperls": {
+   "brand": "Weißer Riese",
+   "name": "Weißer Riese Megaperls",
+   "category": "Vollwaschmittel"
+  },
+  "dreame v20 pro": {
+   "brand": "Dreame",
+   "name": "Dreame V20 Pro",
+   "category": "Geräte & Sonstiges"
+  },
+  "ecovacs deebot t30 pro omni": {
+   "brand": "Ecovacs",
+   "name": "Ecovacs Deebot T30 Pro Omni",
+   "category": "Geräte & Sonstiges"
+  },
+  "domol kolorwaschmittel flussig": {
+   "brand": "Domol",
+   "name": "Domol Colorwaschmittel flüssig",
+   "category": "Colorwaschmittel",
+   "form": "flüssig"
+  },
+  "domol colour waschmittel": {
+   "brand": "Domol",
+   "name": "Domol Colorwaschmittel",
+   "category": "Colorwaschmittel"
+  }
+ }
+}

@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flos Testranking</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: ruhige Rangliste wie ein Laborprotokoll. Kopf, Kategorie-Filter, Testsieger je Kategorie, dann die Liste. */
+  :root {
+    --bg: #f2f5f3;
+    --surface: #ffffff;
+    --surface-2: #e9eeeb;
+    --ink: #14201c;
+    --muted: #55655f;
+    --line: #d9e1dd;
+    --accent: #0b6b5b;
+    --accent-ink: #ffffff;
+    --good: #1c7f45;
+    --mid: #a46b00;
+    --bad: #b8352a;
+    --good-bg: #e0f3e7;
+    --mid-bg: #fbeccb;
+    --bad-bg: #f8dcd8;
+    --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1513; --surface: #16201d; --surface-2: #1f2c28; --ink: #e7efec; --muted: #9bada6;
+      --line: #28372f; --accent: #4cc4aa; --accent-ink: #072019;
+      --good: #5fd08a; --mid: #e5b04a; --bad: #f08074;
+      --good-bg: #17352489; --mid-bg: #3b2d0f; --bad-bg: #3d1b17;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1513; --surface: #16201d; --surface-2: #1f2c28; --ink: #e7efec; --muted: #9bada6;
+    --line: #28372f; --accent: #4cc4aa; --accent-ink: #072019;
+    --good: #5fd08a; --mid: #e5b04a; --bad: #f08074;
+    --good-bg: #173524; --mid-bg: #3b2d0f; --bad-bg: #3d1b17;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 28px 56px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+
+  header h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.05; margin: 0 0 10px; letter-spacing: -0.02em; text-wrap: balance; }
+  header p { margin: 0; max-width: 62ch; color: var(--muted); }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+  .stats b { color: var(--ink); font-variant-numeric: tabular-nums; font-size: 15px; }
+
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+  .chip { flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; padding: 7px 13px; border-radius: 999px; cursor: pointer; display: inline-flex; gap: 7px; align-items: baseline; }
+  .chip small { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .chip[aria-pressed="true"] small { color: inherit; opacity: .8; }
+
+  h2 { font-family: var(--font-display); font-size: 1.35rem; margin: 0 0 12px; letter-spacing: -0.01em; font-weight: 800; }
+  .winners { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; }
+  .winner { text-align: left; border: 1px solid var(--line); background: var(--surface); color: inherit; font: inherit; padding: 12px 14px; border-radius: 10px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .winner:hover { border-color: var(--accent); }
+  .winner .cat { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .winner .nm { font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+  .winner .sc { font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+
+  .toolbar { display: grid; grid-template-columns: 1fr repeat(3, minmax(0, 170px)); gap: 10px; }
+  .toolbar label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); min-width: 0; }
+  .toolbar input, .toolbar select { font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; width: 100%; min-width: 0; }
+  .count { font-size: 13px; color: var(--muted); }
+
+  .list { display: flex; flex-direction: column; gap: 10px; padding: 0; margin: 0; list-style: none; }
+  .row { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 4px 14px; }
+  .score { grid-row: span 2; display: flex; flex-direction: column; align-items: center; align-self: start; border-radius: 10px; padding: 6px 0 5px; font-family: var(--font-display); font-weight: 800; font-variant-numeric: tabular-nums; }
+  .score b { font-size: 1.9rem; line-height: 1; }
+  .score span { font-size: 11px; font-weight: 600; opacity: .8; font-family: var(--font-body); }
+  .score.good { background: var(--good-bg); color: var(--good); }
+  .score.mid { background: var(--mid-bg); color: var(--mid); }
+  .score.bad { background: var(--bad-bg); color: var(--bad); }
+  .score.none { background: var(--surface-2); color: var(--muted); }
+  .rank { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; margin-bottom: 2px; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+  .title h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; font-weight: 600; overflow-wrap: anywhere; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .tag { font-size: 12px; background: var(--surface-2); color: var(--muted); border-radius: 6px; padding: 2px 8px; }
+  .tag.warn { background: var(--mid-bg); color: var(--mid); }
+  .verdict { margin: 8px 0 0; max-width: 70ch; }
+  .quote { margin: 6px 0 0; font-size: 13.5px; color: var(--muted); font-style: italic; max-width: 70ch; }
+  .hist { font-size: 13px; color: var(--muted); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  details.more { margin-top: 8px; }
+  details.more summary { cursor: pointer; font-size: 13px; color: var(--accent); width: fit-content; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; margin-top: 8px; font-size: 14px; }
+  .pc ul { margin: 4px 0 0; padding-left: 18px; }
+  .pc h4 { margin: 0; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .vids { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+  .btn { display: inline-flex; gap: 6px; align-items: center; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 8px; }
+  .btn.alt { background: transparent; color: var(--accent); border: 1px solid var(--line); font-weight: 500; }
+  .btn:hover { filter: brightness(1.08); }
+  .empty { padding: 30px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 12px; }
+
+  .hacks { display: grid; gap: 8px; }
+  .hack { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: flex; gap: 12px; justify-content: space-between; align-items: baseline; }
+  .hack p { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .hack a { flex: none; font-size: 13px; }
+  footer { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 18px; max-width: 75ch; }
+  footer p { margin: 0; }
+  @media (max-width: 640px) {
+    .toolbar { grid-template-columns: 1fr 1fr; }
+    .toolbar label:first-child { grid-column: 1 / -1; }
+    .row { grid-template-columns: 48px minmax(0, 1fr); padding: 12px; }
+    .pc { grid-template-columns: 1fr; }
+    .hack { flex-direction: column; gap: 4px; }
+  }
+  @media (prefers-reduced-motion: no-preference) { .chip, .winner { transition: border-color .15s, background .15s; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Flos Testranking</h1>
+    <p>Alle Produkttests von @florganized auf einen Blick: Welches Waschmittel, welche Spültabs und welcher Reiniger bei Flo wie gut abgeschnitten hat. Bei jeder Bewertung ist das Video verlinkt.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <section aria-label="Kategorien">
+    <div class="chips" id="cats" role="group" aria-label="Kategorie wählen"></div>
+  </section>
+
+  <section id="winnersBox" aria-labelledby="wh">
+    <h2 id="wh">Testsieger je Kategorie</h2>
+    <div class="winners" id="winners"></div>
+  </section>
+
+  <section aria-labelledby="lh">
+    <h2 id="lh">Rangliste</h2>
+    <div class="toolbar">
+      <label for="q">Suche<input id="q" type="search" placeholder="Marke oder Produkt, z. B. Persil" autocomplete="off"></label>
+      <label for="store">Laden<select id="store"></select></label>
+      <label for="form">Form<select id="form"></select></label>
+      <label for="sort">Sortierung
+        <select id="sort">
+          <option value="score">Beste Note zuerst</option>
+          <option value="scoreAsc">Schlechteste zuerst</option>
+          <option value="date">Neueste Tests zuerst</option>
+          <option value="name">Name A bis Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ol class="list" id="list"></ol>
+  </section>
+
+  <section id="hackBox" aria-labelledby="hh" hidden>
+    <h2 id="hh">Hack-Checks</h2>
+    <div class="hacks" id="hacks"></div>
+  </section>
+
+  <footer>
+    <p><b>So entstand die Seite.</b> Ich habe die Videos von @florganized heruntergeladen, den Ton automatisch in Text umgewandelt und daraus Produkt, Note und Begründung herausgelesen. Die Noten sind Flos eigene Wertung von 0 bis 10 und keine Tests dieser Seite.</p>
+    <p>Die Auswertung ist automatisch und kann Fehler enthalten, vor allem bei verhörten Produktnamen. Mit ≈ markierte Noten sind aus dem Zusammenhang erschlossen. Im Zweifel gilt, was im verlinkten Video steht. Die Seite ist eine inoffizielle Zusammenstellung und steht in keiner Verbindung zu Flo.</p>
+    <p id="gen"></p>
+  </footer>
+</div>
+
+<script>
+function boot(D) {
+  var P = D.products;
+  var state = { cat: 'Alle', q: '', store: '', form: '', sort: 'score' };
+  var CAT_ORDER = ['Colorwaschmittel','Vollwaschmittel','Universalwaschmittel','Feinwaschmittel','Waschmittel (Typ unklar)','Weichspüler','Fleckenentferner','Spülmaschinentabs','Handspülmittel','Fettreiniger','Allzweckreiniger','Badreiniger','Kalkreiniger','WC-Reiniger','Glasreiniger','Waschmaschinenreiniger','Geräte & Sonstiges','Sonstiges'];
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function fmt(n) { return String(n).replace('.', ','); }
+  function cls(s) { return s == null ? 'none' : s >= 7 ? 'good' : s >= 5 ? 'mid' : 'bad'; }
+  function dateDe(iso) { var p = iso.split('-'); return p[2] + '.' + p[1] + '.' + p[0]; }
+  function uniq(a) { return a.filter(function (x, i) { return x && a.indexOf(x) === i; }); }
+
+  var rated = P.filter(function (p) { return p.score != null; });
+  $('stats').innerHTML = '';
+  [[D.videos_analyzed + ' von ' + D.videos_total, 'Videos ausgewertet'], [P.length, 'Produkte'], [rated.length, 'mit Note']].forEach(function (s) {
+    var d = el('span'); var b = el('b', null, String(s[0])); d.appendChild(b); d.appendChild(document.createTextNode(' ' + s[1])); $('stats').appendChild(d);
+  });
+  $('gen').textContent = 'Stand der Auswertung: ' + dateDe(D.generated) + '. Ausgewertet sind ' + D.videos_analyzed + ' von ' + D.videos_total + ' Videos auf dem Profil: alle seit Dezember 2024 und ältere Videos mit Bezug zu Tests oder Produkten. Ältere Restock-, Organizing- und Koch-Clips fehlen. Videos ohne gesprochene Bewertung stehen höchstens ohne Note in der Liste.';
+
+  function cats() {
+    var counts = {}; P.forEach(function (p) { counts[p.category] = (counts[p.category] || 0) + 1; });
+    var names = CAT_ORDER.filter(function (c) { return counts[c]; }).concat(Object.keys(counts).filter(function (c) { return CAT_ORDER.indexOf(c) < 0; }));
+    var box = $('cats'); box.innerHTML = '';
+    [['Alle', P.length]].concat(names.map(function (n) { return [n, counts[n]]; })).forEach(function (c) {
+      var b = el('button', 'chip'); b.type = 'button'; b.setAttribute('aria-pressed', String(state.cat === c[0]));
+      b.appendChild(document.createTextNode(c[0])); b.appendChild(el('small', null, String(c[1])));
+      b.onclick = function () { state.cat = c[0]; render(); };
+      box.appendChild(b);
+    });
+    return names;
+  }
+
+  function fillSelect(id, values, allLabel) {
+    var s = $(id); var cur = s.value; s.innerHTML = '';
+    var o = el('option', null, allLabel); o.value = ''; s.appendChild(o);
+    values.forEach(function (v) { var o2 = el('option', null, v); o2.value = v; s.appendChild(o2); });
+    s.value = cur;
+  }
+  fillSelect('store', uniq(P.map(function (p) { return p.store; })).sort(), 'Alle Läden');
+  fillSelect('form', uniq(P.map(function (p) { return p.form; }).filter(function (f) { return f !== 'unbekannt'; })).sort(), 'Alle Formen');
+
+  function winners(names) {
+    var box = $('winners'); box.innerHTML = '';
+    names.forEach(function (c) {
+      var best = P.filter(function (p) { return p.category === c && p.score != null && p.tested_fresh; }).sort(function (a, b) { return b.score - a.score || (b.date > a.date ? 1 : -1); })[0];
+      if (!best || c === 'Waschmittel (Typ unklar)' || c === 'Sonstiges' || c === 'Geräte & Sonstiges') return;
+      var b = el('button', 'winner'); b.type = 'button';
+      b.appendChild(el('span', 'cat', c));
+      b.appendChild(el('span', 'nm', best.name));
+      var sc = el('span', 'sc', fmt(best.score) + ' / 10'); sc.style.color = 'var(--' + cls(best.score) + ')'; b.appendChild(sc);
+      b.onclick = function () { state.cat = c; state.sort = 'score'; $('sort').value = 'score'; render(); $('lh').scrollIntoView({ behavior: 'smooth' }); };
+      box.appendChild(b);
+    });
+  }
+
+  function matches(p) {
+    if (state.cat !== 'Alle' && p.category !== state.cat) return false;
+    if (state.store && p.store !== state.store) return false;
+    if (state.form && p.form !== state.form) return false;
+    if (state.q) {
+      var hay = ((p.brand || '') + ' ' + p.name + ' ' + (p.variant || '') + ' ' + (p.store || '')).toLowerCase();
+      if (state.q.toLowerCase().split(/\s+/).some(function (t) { return t && hay.indexOf(t) < 0; })) return false;
+    }
+    return true;
+  }
+  function sorted(a) {
+    var s = state.sort;
+    a = a.slice();
+    a.sort(function (x, y) {
+      if (s === 'name') return x.name.localeCompare(y.name, 'de');
+      if (s === 'date') return y.date > x.date ? 1 : y.date < x.date ? -1 : 0;
+      var xs = x.score == null ? -1 : x.score, ys = y.score == null ? -1 : y.score;
+      if (s === 'scoreAsc') { if (x.score == null) return 1; if (y.score == null) return -1; return xs - ys || x.name.localeCompare(y.name, 'de'); }
+      return ys - xs || (y.date > x.date ? 1 : -1);
+    });
+    return a;
+  }
+
+  function row(p, i, showRank) {
+    var li = el('li', 'row');
+    var sc = el('div', 'score ' + cls(p.score));
+    sc.appendChild(el('b', null, p.score == null ? '–' : (p.score_confidence === 'inferred' ? '≈' : '') + fmt(p.score)));
+    sc.appendChild(el('span', null, p.score == null ? 'ohne Note' : 'von 10'));
+    if (p.score_confidence === 'inferred') sc.title = 'Note aus dem Zusammenhang erschlossen, im Ton nicht eindeutig.';
+    li.appendChild(sc);
+    var body = el('div'); body.style.minWidth = '0';
+    if (showRank && p.score != null) body.appendChild(el('div', 'rank', 'Platz ' + (i + 1)));
+    var t = el('div', 'title'); t.appendChild(el('h3', null, p.name)); body.appendChild(t);
+    var m = el('div', 'meta');
+    m.appendChild(el('span', 'tag', p.category));
+    if (p.form && p.form !== 'unbekannt') m.appendChild(el('span', 'tag', p.form));
+    if (p.store) m.appendChild(el('span', 'tag', p.store + (p.store_inferred ? ' (vermutet)' : '')));
+    if (p.size) m.appendChild(el('span', 'tag', p.size));
+    if (p.buy) m.appendChild(el('span', 'tag', 'Kaufempfehlung: ' + p.buy));
+    if (!p.tested_fresh) m.appendChild(el('span', 'tag warn', 'Note aus Rückblick-Video'));
+    body.appendChild(m);
+    if (p.verdict) body.appendChild(el('p', 'verdict', p.verdict));
+    if (p.quote) body.appendChild(el('p', 'quote', '„' + p.quote + '“'));
+    var h = p.history.filter(function (x) { return !x.recap; });
+    var scores = uniq(h.map(function (x) { return fmt(x.score); }));
+    if (h.length > 1 && scores.length > 1) body.appendChild(el('div', 'hist', 'Verlauf der Noten: ' + h.map(function (x) { return fmt(x.score) + ' (' + dateDe(x.date) + ')'; }).join(' → ')));
+    if ((p.pros && p.pros.length) || (p.cons && p.cons.length) || p.price_note) {
+      var d = el('details', 'more'); d.appendChild(el('summary', null, 'Pro, Contra und Preis'));
+      var pc = el('div', 'pc');
+      [['Pro', p.pros], ['Contra', p.cons]].forEach(function (x) {
+        if (!x[1] || !x[1].length) return;
+        var c = el('div'); c.appendChild(el('h4', null, x[0])); var ul = el('ul'); x[1].forEach(function (s) { ul.appendChild(el('li', null, s)); }); c.appendChild(ul); pc.appendChild(c);
+      });
+      if (p.price_note) { var c2 = el('div'); c2.appendChild(el('h4', null, 'Preis')); c2.appendChild(el('div', null, p.price_note)); pc.appendChild(c2); }
+      d.appendChild(pc); body.appendChild(d);
+    }
+    var v = el('div', 'vids');
+    p.videos.forEach(function (x, k) {
+      var a = el('a', k === 0 ? 'btn' : 'btn alt', (k === 0 ? '▶ Zum Video' : '▶ ' + (x.recap ? 'Rückblick' : 'Weiteres Video')) + ' · ' + dateDe(x.date));
+      a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; v.appendChild(a);
+    });
+    body.appendChild(v);
+    li.appendChild(body);
+    return li;
+  }
+
+  function render() {
+    var names = cats();
+    var list = sorted(P.filter(matches));
+    var box = $('list'); box.innerHTML = '';
+    var showRank = state.sort === 'score' || state.sort === 'scoreAsc';
+    var r = 0;
+    list.forEach(function (p) { box.appendChild(row(p, r, showRank && state.sort === 'score')); if (p.score != null) r++; });
+    $('count').textContent = list.length + (list.length === 1 ? ' Produkt' : ' Produkte') + (state.cat !== 'Alle' ? ' in „' + state.cat + '“' : '') + ' · ' + list.filter(function (p) { return p.score != null; }).length + ' mit Note';
+    if (!list.length) { var e = el('li', 'empty', 'Keine Produkte gefunden. Probiere eine andere Kategorie oder einen anderen Suchbegriff.'); box.appendChild(e); }
+  }
+  winners(cats());
+  $('q').addEventListener('input', function (e) { state.q = e.target.value.trim(); render(); });
+  $('store').addEventListener('change', function (e) { state.store = e.target.value; render(); });
+  $('form').addEventListener('change', function (e) { state.form = e.target.value; render(); });
+  $('sort').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
+
+  if (D.hacks && D.hacks.length) {
+    $('hackBox').hidden = false;
+    D.hacks.forEach(function (h) {
+      var d = el('div', 'hack'); d.appendChild(el('p', null, h.summary || ''));
+      var a = el('a', null, 'Video · ' + dateDe(h.date)); a.href = h.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; d.appendChild(a);
+      $('hacks').appendChild(d);
+    });
+  }
+  render();
+}
+function loadScript() {
+  var sc = document.createElement('script'); sc.src = 'data.js';
+  sc.onload = function () { boot(window.DATA || { products: [], hacks: [] }); };
+  sc.onerror = function () { document.getElementById('list').textContent = 'Die Daten konnten nicht geladen werden.'; };
+  document.head.appendChild(sc);
+}
+fetch('data.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(boot).catch(loadScript);
+</script>
+
+</body>
+</html>
