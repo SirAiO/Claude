@@ -268,6 +268,7 @@ function boot(D) {
     if (p.size) m.appendChild(el('span', 'tag', p.size));
     if (p.buy) m.appendChild(el('span', 'tag', 'Kaufempfehlung: ' + p.buy));
     if (!p.tested_fresh) m.appendChild(el('span', 'tag warn', 'Note aus Rückblick-Video'));
+    if (p.score_source === 'text_im_bild') m.appendChild(el('span', 'tag', 'Note aus Text im Video'));
     body.appendChild(m);
     if (p.verdict) body.appendChild(el('p', 'verdict', p.verdict));
     if (p.quote) body.appendChild(el('p', 'quote', '„' + p.quote + '“'));

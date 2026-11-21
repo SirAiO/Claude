@@ -118,6 +118,7 @@ for key, es in by_key.items():
         'cons': p.get('cons') or [],
         'price_note': best_text(es, 'price_note'),
         'quote': p.get('quote') or best_text(es, 'quote'),
+        'score_source': p.get('score_source'),
         'date': prim['date'],
         'tested_fresh': bool(fresh),
         'history': history,

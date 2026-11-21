@@ -15,7 +15,8 @@ Nicht ausgewertet sind ältere Restock-, Organizing- und Koch-Clips (2021 bis 20
 1. Videoliste und Audio mit `yt-dlp` (`pipeline/download.py`). Für das Audio wird die Tonspur des Videos selbst genutzt, nicht der separate TikTok-Sound.
 2. Transkription mit `faster-whisper` (Modell `small`, Deutsch) in `pipeline/transcribe.py`. Zusätzlich werden die letzten 30 Sekunden ohne Sprachfilter erneut transkribiert, wenn im Haupttext keine Note erkennbar ist.
 3. Auswertung der Transkripte zu Produkt, Kategorie, Note, Fazit und Zitat nach `pipeline/EXTRACT_PROMPT.md`.
-4. Zusammenführen mehrfach getesteter Produkte in `pipeline/merge.py` (mit `pipeline/merge_map.json`).
+4. Stumme Videos (nur Musik): Text im Bild per OCR (`pipeline/visual.py`, `frameocr.py`, `endcard.py`). So wurden zwei weitere Noten gefunden (Domol Colorwaschpulver, Denkmit Pro Climate Color, jeweils 4/10).
+5. Zusammenführen mehrfach getesteter Produkte in `pipeline/merge.py` (mit `pipeline/merge_map.json`).
 
 `analysis/` enthält die Rohdaten: `transcripts.json`, `extraction.json`, `all_videos.json`.
 

@@ -3166,7 +3166,7 @@
   "id": "7668386124942920992",
   "kind": "test",
   "summary": "Flo testet das Domol Colorwaschpulver von Rossmann mit seinem Standard-Fleckentest. Ein Farbübertragungsschutz fehlt, mehrere Flecken bleiben; die genannte 7 von 10 bezieht sich vermutlich auf das Lidl-Formil und nicht auf Domol, daher keine Note erfasst.",
-  "transcript_quality": "mittel",
+  "transcript_quality": "schlecht",
   "products": [
    {
     "brand": "Domol",
@@ -3177,13 +3177,13 @@
     "form": "Pulver",
     "store": "Rossmann",
     "store_inferred": true,
-    "score": null,
-    "score_confidence": "none",
+    "score": 4,
+    "score_confidence": "explicit",
     "score_truncated": false,
     "from_recap": false,
     "prior_scores": [],
     "buy_verdict": null,
-    "verdict": "Nach dem ersten Waschgang noch einige Flecken sichtbar, kein Farbübertragungsschutz (rosa Shirt). Duft fast neutral, typischer Discounter-Geruch. Eine eindeutige Note für Domol ist im Transkript nicht klar zuordenbar (die 7 von 10 gehört wohl zu Lidl Formil, das als bestes Colorwaschmittel erwähnt wird).",
+    "verdict": "Nach dem ersten Waschgang noch einige Flecken sichtbar, kein Farbübertragungsschutz (rosa Shirt). Duft fast neutral, typischer Discounter-Geruch. Eine eindeutige Note für Domol ist im Transkript nicht klar zuordenbar (die 7 von 10 gehört wohl zu Lidl Formil, das als bestes Colorwaschmittel erwähnt wird). Note als Text im Video eingeblendet.",
     "pros": [],
     "cons": [
      "kein Farbübertragungsschutz",
@@ -3191,7 +3191,8 @@
      "Duft kaum vorhanden"
     ],
     "price_note": null,
-    "quote": "Es hat sich auch nicht durch einen besonders starken Anfärbeschutz ausgezeichnet."
+    "quote": "Bildeinblendung im Video: „Domol Colorwaschpulver 4/10“",
+    "score_source": "text_im_bild"
    }
   ]
  },
@@ -3956,13 +3957,13 @@
     "form": "unbekannt",
     "store": "dm",
     "store_inferred": true,
-    "score": null,
-    "score_confidence": "none",
+    "score": 4,
+    "score_confidence": "explicit",
     "score_truncated": false,
     "from_recap": false,
     "prior_scores": [],
     "buy_verdict": null,
-    "verdict": "Flo vergibt nur eine sehr niedrige Note für die Leistung (Zahl im Transkript verhört: 'Riehe von 10'). Positiv: Konzentrat mit sehr geringer Dosierung, Duft frisch und nicht aufdringlich, ähnlich dem flüssigen Lidl-Vollwaschmittel.",
+    "verdict": "Flo vergibt nur eine sehr niedrige Note für die Leistung (Zahl im Transkript verhört: 'Riehe von 10'). Positiv: Konzentrat mit sehr geringer Dosierung, Duft frisch und nicht aufdringlich, ähnlich dem flüssigen Lidl-Vollwaschmittel. Note als Text im Video eingeblendet.",
     "pros": [
      "Konzentrat, sehr geringe Dosiermenge",
      "Duft frisch, nicht aufdringlich"
@@ -3971,7 +3972,8 @@
      "schwache Waschleistung (laut niedriger Note)"
     ],
     "price_note": null,
-    "quote": "muss ich hier für diese Leistung tatsächlich nur eine Riehe von 10 vergeben"
+    "quote": "Bildeinblendung im Video: „Denkmit pro climate Colorwaschmittel flüssig 4/10“",
+    "score_source": "text_im_bild"
    }
   ]
  },
