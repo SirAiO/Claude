@@ -7509,62 +7509,42 @@
    ]
   },
   {
-   "key": "spee mega perls",
+   "key": "spee megaperls",
    "brand": "Spee",
-   "name": "Spee Mega Perls",
-   "variant": null,
+   "name": "Spee Megaperls Universal",
+   "variant": "Universal",
    "size": null,
-   "category": "Waschmittel (Typ unklar)",
+   "category": "Universalwaschmittel",
    "form": "Perlen/Granulat",
    "store": "Rossmann",
    "store_inferred": false,
    "score": null,
    "score_confidence": "none",
-   "buy": "ok",
-   "verdict": "In Flos eigenem Test ziemlich gut, kann man probieren; Weißer Riese sei im Test oft schlecht weggekommen.",
-   "pros": [],
+   "buy": null,
+   "verdict": "Im Fleckentest mit 10 Waschmitteln: 1. Platz. Günstiges Waschmittel mit guter Fleckentfernung, die Flo selbst nicht erwartet hätte.",
+   "pros": [
+    "Gute Fleckentfernung",
+    "Günstig"
+   ],
    "cons": [],
    "price_note": null,
-   "quote": "bei mir in meinem eigenen Test waren die Spee Mega Perls ziemlich gut das könnte man probieren",
-   "score_source": null,
-   "notes": [],
-   "date": "2025-02-23",
-   "tested_fresh": false,
-   "history": [],
-   "videos": [
-    {
-     "id": "7474631445546470679",
-     "url": "https://www.tiktok.com/@florganized/video/7474631445546470679",
-     "date": "2025-02-23",
-     "recap": true
-    }
-   ]
-  },
-  {
-   "key": "spee megaperls",
-   "brand": "Spee",
-   "name": "Spee Megaperls",
-   "variant": null,
-   "size": null,
-   "category": "Waschmittel (Typ unklar)",
-   "form": "Perlen/Granulat",
-   "store": null,
-   "store_inferred": false,
-   "score": null,
-   "score_confidence": "none",
-   "buy": null,
-   "verdict": "Platz 1 und Gewinner von Staffel 2: sehr gute Leistung, gelbe Flecken deutlich schwächer als bei allen anderen, Ketchup nahezu komplett entfernt, Fettfleck noch leicht erkennbar.",
-   "pros": [
-    "Gelbe Flecken deutlich schwächer als bei allen anderen",
-    "Ketchupfleck nahezu komplett entfernt"
-   ],
-   "cons": [
-    "Fettfleck noch etwas erkennbar"
-   ],
-   "price_note": null,
-   "quote": "Ich muss sagen, ich finde wirklich, das Spee hat sich super geschlagen! Also Hands up für den Gewinner von Staffel 2.",
+   "quote": "1. Platz: Günstiges Waschmittel das eine gute Fleckentfernung gezeigt hat. Hätte ich selbst nicht erwartet.",
    "score_source": null,
    "notes": [
+    {
+     "video": "7474631445546470679",
+     "url": "https://www.tiktok.com/@florganized/video/7474631445546470679",
+     "date": "2025-02-23",
+     "recap": true,
+     "text": "In Flos eigenem Test ziemlich gut, kann man probieren; Weißer Riese sei im Test oft schlecht weggekommen."
+    },
+    {
+     "video": "7455741746035690774",
+     "url": "https://www.tiktok.com/@florganized/video/7455741746035690774",
+     "date": "2025-01-03",
+     "recap": false,
+     "text": "Platz 1 und Gewinner von Staffel 2: sehr gute Leistung, gelbe Flecken deutlich schwächer als bei allen anderen, Ketchup nahezu komplett entfernt, Fettfleck noch leicht erkennbar."
+    },
     {
      "video": "7454338106091719958",
      "url": "https://www.tiktok.com/@florganized/video/7454338106091719958",
@@ -7573,10 +7553,16 @@
      "text": "Zwischenstand ohne Note: Gelbe Flecken wie bei allen noch da, Ketchup nicht mehr ganz so stark, Ölfleck wird erst bei Tageslicht beurteilt."
     }
    ],
-   "date": "2025-01-03",
+   "date": "2025-02-05",
    "tested_fresh": true,
    "history": [],
    "videos": [
+    {
+     "id": "7467974992970468630",
+     "url": "https://www.tiktok.com/@florganized/video/7467974992970468630",
+     "date": "2025-02-05",
+     "recap": false
+    },
     {
      "id": "7455741746035690774",
      "url": "https://www.tiktok.com/@florganized/video/7455741746035690774",
@@ -7588,6 +7574,12 @@
      "url": "https://www.tiktok.com/@florganized/video/7454338106091719958",
      "date": "2024-12-30",
      "recap": false
+    },
+    {
+     "id": "7474631445546470679",
+     "url": "https://www.tiktok.com/@florganized/video/7474631445546470679",
+     "date": "2025-02-23",
+     "recap": true
     }
    ]
   },

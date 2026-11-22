@@ -6983,7 +6983,7 @@
  {
   "id": "7467974992970468630",
   "kind": "test",
-  "summary": "Foto-Beitrag „10 Waschmittel im Fleckentest“ (Erde, Öl, Ketchup, Senf, Curry). Ranking ohne Noten, zwei Folien (Platz 1 und eine weitere) liegen noch nicht vor.",
+  "summary": "Foto-Beitrag „10 Waschmittel im Fleckentest“ (Erde, Öl, Ketchup, Senf, Curry). Ranking ohne Noten: Platz 1 Spee Megaperls Universal, Platz 2 Formil Vollwaschmittel Pulver.",
   "transcript_quality": "gut",
   "products": [
    {
@@ -7193,6 +7193,31 @@
     "cons": [],
     "price_note": null,
     "quote": null,
+    "score_source": null
+   },
+   {
+    "brand": "Spee",
+    "name": "Spee Megaperls",
+    "variant": "Universal",
+    "size": null,
+    "category": "Universalwaschmittel",
+    "form": "Perlen/Granulat",
+    "store": null,
+    "store_inferred": false,
+    "score": null,
+    "score_confidence": "none",
+    "score_truncated": false,
+    "from_recap": false,
+    "prior_scores": [],
+    "buy_verdict": null,
+    "verdict": "Im Fleckentest mit 10 Waschmitteln: 1. Platz. Günstiges Waschmittel mit guter Fleckentfernung, die Flo selbst nicht erwartet hätte.",
+    "pros": [
+     "Gute Fleckentfernung",
+     "Günstig"
+    ],
+    "cons": [],
+    "price_note": null,
+    "quote": "1. Platz: Günstiges Waschmittel das eine gute Fleckentfernung gezeigt hat. Hätte ich selbst nicht erwartet.",
     "score_source": null
    }
   ]

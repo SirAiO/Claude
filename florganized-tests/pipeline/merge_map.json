@@ -33,7 +33,8 @@
   "lidl spulmittel dauertest": "w5 all in one complete tabs",
   "formil vollwaschmittel pulver": "formil vollwaschmittel premium",
   "formil vollwaschmittel flussig": "formil vollwaschmittel premium flussig",
-  "spee aktiv 4in1 flussigwaschmittel": "spee flussigwaschmittel"
+  "spee aktiv 4in1 flussigwaschmittel": "spee flussigwaschmittel",
+  "spee mega perls": "spee megaperls"
  },
  "rename": {
   "denkmit denk mit vollwaschmittel premium": {
@@ -135,6 +136,12 @@
    "name": "Spee Aktiv 4in1 Flüssigwaschmittel",
    "category": "Vollwaschmittel",
    "form": "flüssig"
+  },
+  "spee megaperls": {
+   "brand": "Spee",
+   "name": "Spee Megaperls Universal",
+   "category": "Universalwaschmittel",
+   "form": "Perlen/Granulat"
   }
  }
 }
