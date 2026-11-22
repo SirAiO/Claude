@@ -102,6 +102,9 @@
   .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; margin-top: 8px; font-size: 14px; }
   .pc ul { margin: 4px 0 0; padding-left: 18px; }
   .pc h4 { margin: 0; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .notes { margin-top: 10px; font-size: 14px; }
+  .notes h4 { margin: 0 0 4px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .notes .note { margin: 0 0 6px; max-width: 70ch; }
   .vids { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
   .btn { display: inline-flex; gap: 6px; align-items: center; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 8px; }
   .btn.alt { background: transparent; color: var(--accent); border: 1px solid var(--line); font-weight: 500; }
@@ -274,15 +277,26 @@ function boot(D) {
     if (p.quote) body.appendChild(el('p', 'quote', '„' + p.quote + '“'));
     var h = p.history.filter(function (x, k, arr) { return k === 0 || x.score !== arr[k - 1].score; });
     if (h.length > 1) body.appendChild(el('div', 'hist', 'Verlauf der Noten: ' + h.map(function (x) { return fmt(x.score) + ' (' + dateDe(x.date) + (x.recap ? ', Rückblick' : '') + ')'; }).join(' → ')));
-    if ((p.pros && p.pros.length) || (p.cons && p.cons.length) || p.price_note) {
-      var d = el('details', 'more'); d.appendChild(el('summary', null, 'Pro, Contra und Preis'));
+    var notes = p.notes || [];
+    if ((p.pros && p.pros.length) || (p.cons && p.cons.length) || p.price_note || notes.length) {
+      var d = el('details', 'more'); d.appendChild(el('summary', null, 'Pro, Contra und weitere Einschätzungen'));
       var pc = el('div', 'pc');
       [['Pro', p.pros], ['Contra', p.cons]].forEach(function (x) {
         if (!x[1] || !x[1].length) return;
         var c = el('div'); c.appendChild(el('h4', null, x[0])); var ul = el('ul'); x[1].forEach(function (s) { ul.appendChild(el('li', null, s)); }); c.appendChild(ul); pc.appendChild(c);
       });
       if (p.price_note) { var c2 = el('div'); c2.appendChild(el('h4', null, 'Preis')); c2.appendChild(el('div', null, p.price_note)); pc.appendChild(c2); }
-      d.appendChild(pc); body.appendChild(d);
+      d.appendChild(pc);
+      if (notes.length) {
+        var nb = el('div', 'notes'); nb.appendChild(el('h4', null, 'Aus anderen Videos'));
+        notes.forEach(function (n) {
+          var row = el('p', 'note');
+          var a = el('a', null, dateDe(n.date) + (n.recap ? ' · Rückblick' : '')); a.href = n.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+          row.appendChild(a); row.appendChild(document.createTextNode(': ' + n.text)); nb.appendChild(row);
+        });
+        d.appendChild(nb);
+      }
+      body.appendChild(d);
     }
     var v = el('div', 'vids');
     p.videos.forEach(function (x, k) {

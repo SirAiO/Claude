@@ -28,7 +28,12 @@
   "persil mega perls": "persil universal megaperls",
   "persil color pulver tiefenrein excellence": "persil color pulver",
   "perwoll": "perwoll feinwaschmittel",
-  "sagrotan badreiniger": "sagrotan bad reiniger 2in1 activ botanic"
+  "sagrotan badreiniger": "sagrotan bad reiniger 2in1 activ botanic",
+  "lidl all in 1 complete geschirrreiniger caps": "w5 all in one complete tabs",
+  "lidl spulmittel dauertest": "w5 all in one complete tabs",
+  "formil vollwaschmittel pulver": "formil vollwaschmittel premium",
+  "formil vollwaschmittel flussig": "formil vollwaschmittel premium flussig",
+  "spee aktiv 4in1 flussigwaschmittel": "spee flussigwaschmittel"
  },
  "rename": {
   "denkmit denk mit vollwaschmittel premium": {
@@ -112,6 +117,24 @@
    "brand": "Domol",
    "name": "Domol Colorwaschmittel",
    "category": "Colorwaschmittel"
+  },
+  "w5 all in one complete tabs": {
+   "brand": "W5",
+   "name": "W5 All-in-1 Complete Geschirr-Reiniger Caps",
+   "category": "Spülmaschinentabs",
+   "form": "Caps/Pods"
+  },
+  "formil vollwaschmittel premium": {
+   "brand": "Formil",
+   "name": "Formil Vollwaschmittel Premium (Pulver)",
+   "category": "Vollwaschmittel",
+   "form": "Pulver"
+  },
+  "spee flussigwaschmittel": {
+   "brand": "Spee",
+   "name": "Spee Aktiv 4in1 Flüssigwaschmittel",
+   "category": "Vollwaschmittel",
+   "form": "flüssig"
   }
  }
 }

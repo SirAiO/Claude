@@ -97,6 +97,14 @@ for key, es in by_key.items():
             m = videos[e['video']]
             vids.append({'id': m['id'], 'url': m['url'], 'date': m['date'], 'recap': e['recap']})
     vids.sort(key=lambda x: (x['recap'], -int(x['date'].replace('-', ''))))
+    notes = []
+    seen_v = {prim['video']}
+    for e in es:
+        t = e['p'].get('verdict')
+        if t and e['video'] not in seen_v:
+            seen_v.add(e['video'])
+            notes.append({'video': e['video'], 'url': videos[e['video']]['url'], 'date': e['date'], 'recap': e['recap'], 'text': t})
+    notes = notes[:3]
     rn = renames.get(key, {})
     if rn.get('category'): category = rn['category']
     if rn.get('form'): form = rn['form']
@@ -119,17 +127,23 @@ for key, es in by_key.items():
         'price_note': best_text(es, 'price_note'),
         'quote': p.get('quote') or best_text(es, 'quote'),
         'score_source': p.get('score_source'),
+        'notes': notes,
         'date': prim['date'],
         'tested_fresh': bool(fresh),
         'history': history,
         'videos': vids,
     })
 
-# manuelle Korrektur: Dauertest-Update spaeterer Rueckblicke ersetzt die frische Note
+# manuelle Korrektur: Dauertest-Updates spaeterer Rueckblicke ersetzen die frische Note
+OVERRIDES = {
+    'ecofreude spulmaschinentabs': (8, 'Im Dauertest später von 9 auf 8 gesenkt (Rückblick-Videos).'),
+    'w5 all in one complete tabs': (6, 'Im Dauertest später von 8 auf 6 gesenkt: nach 10 bis 12 Spülgängen Teeverfärbungen in Tassen (Rückblick-Video).'),
+}
 for x in products:
-    if x['key'] == 'ecofreude spulmaschinentabs':
-        x['score'] = 8
-        x['verdict'] = (x['verdict'] or '').rstrip('.') + '. Im Dauertest später von 9 auf 8 gesenkt (Rückblick-Videos).'
+    if x['key'] in OVERRIDES:
+        sc, note = OVERRIDES[x['key']]
+        x['score'] = sc
+        x['verdict'] = (x['verdict'] or '').rstrip('.') + '. ' + note
         x['tested_fresh'] = True
 products.sort(key=lambda x: (-(x['score'] if x['score'] is not None else -1), x['name']))
 out = {
