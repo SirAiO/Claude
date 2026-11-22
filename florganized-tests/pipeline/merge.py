@@ -125,6 +125,12 @@ for key, es in by_key.items():
         'videos': vids,
     })
 
+# manuelle Korrektur: Dauertest-Update spaeterer Rueckblicke ersetzt die frische Note
+for x in products:
+    if x['key'] == 'ecofreude spulmaschinentabs':
+        x['score'] = 8
+        x['verdict'] = (x['verdict'] or '').rstrip('.') + '. Im Dauertest später von 9 auf 8 gesenkt (Rückblick-Videos).'
+        x['tested_fresh'] = True
 products.sort(key=lambda x: (-(x['score'] if x['score'] is not None else -1), x['name']))
 out = {
     'generated': datetime.date.today().isoformat(),

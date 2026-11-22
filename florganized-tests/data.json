@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21",
+ "generated": "2026-11-22",
  "videos_total": 945,
  "videos_analyzed": 402,
  "products": [
@@ -775,7 +775,7 @@
   {
    "key": "ecofreude spulmaschinentabs",
    "brand": "Ecofreude",
-   "name": "Ecofreude Spültabs",
+   "name": "Ecofreude Spülmaschinentabs",
    "variant": null,
    "size": null,
    "category": "Spülmaschinentabs",
@@ -784,16 +784,28 @@
    "store_inferred": false,
    "score": 8,
    "score_confidence": "explicit",
-   "buy": "kaufen",
-   "verdict": "Kaufampel grün; im Dauertest von der Erstnote auf 8 von 10 heruntergestuft, aber weiterhin super.",
-   "pros": [],
-   "cons": [],
+   "buy": null,
+   "verdict": "Sehr gutes Spülergebnis trotz neuer Verpackung; kleine Rückstände an Auflaufform, Teeverfärbungen in der Tasse blieben (Tasse war stark vorbelastet, nicht ganz fair). Kommen in den Dauertest. Produktname aus dem Bildtext des Videos (Ecofreude Geschirr-Reiniger Tabs, Rossmann). Im Dauertest später von 9 auf 8 gesenkt (Rückblick-Videos).",
+   "pros": [
+    "Auflaufform bis auf Kleinigkeiten sauber",
+    "Lieblings- und Go-To-Tabs"
+   ],
+   "cons": [
+    "Teeverfärbungen in der Tasse nicht komplett entfernt",
+    "kleine Rückstände an der Auflaufform"
+   ],
    "price_note": null,
-   "quote": "habe ich sie im Dauertest runtergewertet auf ne 8 von 10 aber trotzdem immer noch super",
+   "quote": "jedenfalls eine 9 von 10",
    "score_source": null,
-   "date": "2026-10-21",
-   "tested_fresh": false,
+   "date": "2026-07-15",
+   "tested_fresh": true,
    "history": [
+    {
+     "video": "7662762796022549792",
+     "date": "2026-07-15",
+     "score": 9,
+     "recap": false
+    },
     {
      "video": "7686143792600157472",
      "date": "2026-09-16",
@@ -808,6 +820,12 @@
     }
    ],
    "videos": [
+    {
+     "id": "7662762796022549792",
+     "url": "https://www.tiktok.com/@florganized/video/7662762796022549792",
+     "date": "2026-07-15",
+     "recap": false
+    },
     {
      "id": "7699139250909990177",
      "url": "https://www.tiktok.com/@florganized/video/7699139250909990177",
@@ -2202,19 +2220,19 @@
    ]
   },
   {
-   "key": "lidl spulmaschinentabs name unbekannt",
-   "brand": "Lidl",
-   "name": "Lidl Spülmaschinentabs",
+   "key": "lidl all in 1 complete geschirrreiniger caps",
+   "brand": null,
+   "name": "Lidl All-in-1 Complete Geschirrreiniger Caps",
    "variant": null,
    "size": null,
    "category": "Spülmaschinentabs",
-   "form": "Tabs",
+   "form": "Caps/Pods",
    "store": "Lidl",
    "store_inferred": false,
    "score": 6,
    "score_confidence": "explicit",
    "buy": "ok",
-   "verdict": "Dauertest nach 10 bis 12 Spülgängen abgebrochen, weil Teeverfärbungen in Tassen mit weißer Keramikbeschichtung immer schlimmer wurden. Auf 6 abgestuft; für Teetrinker ungeeignet, sonst guter Job.",
+   "verdict": "Dauertest nach 10 bis 12 Spülgängen abgebrochen, weil Teeverfärbungen in Tassen mit weißer Keramikbeschichtung immer schlimmer wurden. Auf 6 abgestuft; für Teetrinker ungeeignet, sonst guter Job. Produktname aus dem Bildtext des Videos (All-in-1 Complete Geschirr-Reiniger Caps).",
    "pros": [
     "sonst guter Job"
    ],
@@ -3846,6 +3864,50 @@
      "id": "7697262835562269985",
      "url": "https://www.tiktok.com/@florganized/video/7697262835562269985",
      "date": "2026-10-16",
+     "recap": false
+    }
+   ]
+  },
+  {
+   "key": "formil vollwaschmittel premium flussig",
+   "brand": "Formil",
+   "name": "Formil Vollwaschmittel Premium flüssig",
+   "variant": null,
+   "size": null,
+   "category": "Vollwaschmittel",
+   "form": "flüssig",
+   "store": "Lidl",
+   "store_inferred": true,
+   "score": 4,
+   "score_confidence": "explicit",
+   "buy": null,
+   "verdict": "Schlechte Waschleistung: Ölfleck weg, Ketchup in Ordnung entfernt, andere Flecken bleiben, T-Shirt gelblich verfärbt (erneute Anschmutzung). Note und Produktname als Text im Video eingeblendet (Formil Flüssigwaschmittel 4/10).",
+   "pros": [
+    "Ölfleck entfernt",
+    "Ketchupfleck gut entfernt"
+   ],
+   "cons": [
+    "übrige Flecken bleiben",
+    "T-Shirt gelblich verfärbt"
+   ],
+   "price_note": null,
+   "quote": "Vor dem Hintergrund kann ich im Prinzip nur sagen 4 von 10.",
+   "score_source": "text_im_bild",
+   "date": "2026-06-26",
+   "tested_fresh": true,
+   "history": [
+    {
+     "video": "7655774334321003809",
+     "date": "2026-06-26",
+     "score": 4,
+     "recap": false
+    }
+   ],
+   "videos": [
+    {
+     "id": "7655774334321003809",
+     "url": "https://www.tiktok.com/@florganized/video/7655774334321003809",
+     "date": "2026-06-26",
      "recap": false
     }
    ]

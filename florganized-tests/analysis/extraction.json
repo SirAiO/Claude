@@ -2721,12 +2721,12 @@
     "quote": "Die 8 von 10 darf bleiben"
    },
    {
-    "brand": "Lidl",
-    "name": "Lidl Spülmaschinentabs (Name unbekannt)",
+    "brand": null,
+    "name": "Lidl All-in-1 Complete Geschirrreiniger Caps",
     "variant": null,
     "size": null,
     "category": "Spülmaschinentabs",
-    "form": "Tabs",
+    "form": "Caps/Pods",
     "store": "Lidl",
     "store_inferred": false,
     "score": 6,
@@ -2740,7 +2740,7 @@
      }
     ],
     "buy_verdict": "ok",
-    "verdict": "Dauertest nach 10 bis 12 Spülgängen abgebrochen, weil Teeverfärbungen in Tassen mit weißer Keramikbeschichtung immer schlimmer wurden. Auf 6 abgestuft; für Teetrinker ungeeignet, sonst guter Job.",
+    "verdict": "Dauertest nach 10 bis 12 Spülgängen abgebrochen, weil Teeverfärbungen in Tassen mit weißer Keramikbeschichtung immer schlimmer wurden. Auf 6 abgestuft; für Teetrinker ungeeignet, sonst guter Job. Produktname aus dem Bildtext des Videos (All-in-1 Complete Geschirr-Reiniger Caps).",
     "pros": [
      "sonst guter Job"
     ],
@@ -3445,13 +3445,13 @@
   "transcript_quality": "mittel",
   "products": [
    {
-    "brand": null,
-    "name": "Unbekanntes Produkt",
+    "brand": "Ecofreude",
+    "name": "Ecofreude Spülmaschinentabs",
     "variant": null,
     "size": null,
     "category": "Spülmaschinentabs",
     "form": "Tabs",
-    "store": null,
+    "store": "Rossmann",
     "store_inferred": false,
     "score": 9,
     "score_confidence": "explicit",
@@ -3459,7 +3459,7 @@
     "from_recap": false,
     "prior_scores": [],
     "buy_verdict": null,
-    "verdict": "Sehr gutes Spülergebnis trotz neuer Verpackung; kleine Rückstände an Auflaufform, Teeverfärbungen in der Tasse blieben (Tasse war stark vorbelastet, nicht ganz fair). Kommen in den Dauertest.",
+    "verdict": "Sehr gutes Spülergebnis trotz neuer Verpackung; kleine Rückstände an Auflaufform, Teeverfärbungen in der Tasse blieben (Tasse war stark vorbelastet, nicht ganz fair). Kommen in den Dauertest. Produktname aus dem Bildtext des Videos (Ecofreude Geschirr-Reiniger Tabs, Rossmann).",
     "pros": [
      "Auflaufform bis auf Kleinigkeiten sauber",
      "Lieblings- und Go-To-Tabs"
@@ -3644,21 +3644,21 @@
   "transcript_quality": "mittel",
   "products": [
    {
-    "brand": null,
-    "name": "Unbekanntes Produkt",
+    "brand": "Formil",
+    "name": "Formil Vollwaschmittel Premium flüssig",
     "variant": null,
     "size": null,
-    "category": "Waschmittel (Typ unklar)",
-    "form": "unbekannt",
-    "store": null,
-    "store_inferred": false,
+    "category": "Vollwaschmittel",
+    "form": "flüssig",
+    "store": "Lidl",
+    "store_inferred": true,
     "score": 4,
     "score_confidence": "explicit",
     "score_truncated": false,
     "from_recap": false,
     "prior_scores": [],
     "buy_verdict": null,
-    "verdict": "Schlechte Waschleistung: Ölfleck weg, Ketchup in Ordnung entfernt, andere Flecken bleiben, T-Shirt gelblich verfärbt (erneute Anschmutzung).",
+    "verdict": "Schlechte Waschleistung: Ölfleck weg, Ketchup in Ordnung entfernt, andere Flecken bleiben, T-Shirt gelblich verfärbt (erneute Anschmutzung). Note und Produktname als Text im Video eingeblendet (Formil Flüssigwaschmittel 4/10).",
     "pros": [
      "Ölfleck entfernt",
      "Ketchupfleck gut entfernt"
@@ -3668,7 +3668,8 @@
      "T-Shirt gelblich verfärbt"
     ],
     "price_note": null,
-    "quote": "Vor dem Hintergrund kann ich im Prinzip nur sagen 4 von 10."
+    "quote": "Vor dem Hintergrund kann ich im Prinzip nur sagen 4 von 10.",
+    "score_source": "text_im_bild"
    }
   ]
  },

@@ -272,9 +272,8 @@ function boot(D) {
     body.appendChild(m);
     if (p.verdict) body.appendChild(el('p', 'verdict', p.verdict));
     if (p.quote) body.appendChild(el('p', 'quote', '„' + p.quote + '“'));
-    var h = p.history.filter(function (x) { return !x.recap; });
-    var scores = uniq(h.map(function (x) { return fmt(x.score); }));
-    if (h.length > 1 && scores.length > 1) body.appendChild(el('div', 'hist', 'Verlauf der Noten: ' + h.map(function (x) { return fmt(x.score) + ' (' + dateDe(x.date) + ')'; }).join(' → ')));
+    var h = p.history.filter(function (x, k, arr) { return k === 0 || x.score !== arr[k - 1].score; });
+    if (h.length > 1) body.appendChild(el('div', 'hist', 'Verlauf der Noten: ' + h.map(function (x) { return fmt(x.score) + ' (' + dateDe(x.date) + (x.recap ? ', Rückblick' : '') + ')'; }).join(' → ')));
     if ((p.pros && p.pros.length) || (p.cons && p.cons.length) || p.price_note) {
       var d = el('details', 'more'); d.appendChild(el('summary', null, 'Pro, Contra und Preis'));
       var pc = el('div', 'pc');
