@@ -19,7 +19,7 @@ Kaffeego hat aktuell unter anderem folgende Produkte im Angebot:
 Das Unternehmen hat sich das Ziel gesetzt, seine Produkte auch **deutschlandweit in den üblichen
 Supermarktketten** zu vertreiben und benötigt dazu folgende Unterstützung:
 
-> ⚠ Der Satz bricht ab: Die Liste der gewünschten Unterstützung fehlt. Bitte nachliefern.
+> Hier endet die Beschreibung. Es folgt kein weiterer Satz (von euch bestätigt); die zweite Beschreibung liefert die konkrete Aufgabe.
 
 ## Beschreibung 2 (Kampagne)
 
@@ -47,9 +47,7 @@ Sie hat nur ein Ziel: **neugierig machen, die Linie vorstellen und zum Weitererz
 
 ## Offene Punkte / zu klären
 
-- Fehlender Schluss von Beschreibung 1 („benötigt dazu folgende Unterstützung: …“).
 - Quelle/Beleg der Angabe „bis zu 67 % weniger Säure“ für das Quellenverzeichnis.
 - Existiert schon ein Kaffeego-Corporate-Design (Farben, Logo, Schrift)? Ist es im Unterricht
   gegeben? Es soll ja übernommen werden, nicht neu entwickelt.
-- Kampagnenzeitraum und Budget (laut Briefing-Karte: 10.000 €, siehe `00b-briefing-karten.md`) mit
-  der Lehrkraft bestätigen.
+- Budget laut Briefing-Karte: 10.000 € (siehe `00b-briefing-karten.md`); Timing ist laut euch unwichtig.

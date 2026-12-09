@@ -29,7 +29,7 @@ Aufgabe nicht mit, Bildseiten also separat prüfen.
 ## Arbeitsablauf
 
 1. **Situationsbeschreibung** liegt in `notizen/00-situation.md`, euer Karten-Briefing in `notizen/00b-briefing-karten.md`
-   (⚠-Stellen gegenprüfen, Schluss von Beschreibung 1 fehlt noch).
+   (von euch geprüft und korrigiert).
 2. Reihenfolge der Notizen: Situation → Ziele → Zielgruppe → Copy-Strategie. Jedes Kapitel
    baut auf dem vorherigen auf („runde Sache“).
 3. Texte selbst schreiben, KI nur als Hilfsmittel, jede Nutzung sofort in `ki-protokoll.md` eintragen.

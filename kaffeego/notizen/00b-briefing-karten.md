@@ -1,8 +1,7 @@
 # 00b – Euer eigenes Briefing (Blitzbriefing-Karten)
 
-Abschrift der Fotos in `aufgabe/briefing-fotos/` (11 Bilder). Handschrift und Chip-Positionen
-sind teils schwer lesbar: **mit ⚠ markierte Stellen bitte gegenprüfen**. Das ist eure Arbeitsgrundlage
-und nur eine Übertragung, keine Auswertung.
+Abschrift der Fotos in `aufgabe/briefing-fotos/` (11 Bilder), von euch nachgeprüft und korrigiert
+(Stand 2026-12-09). Das ist eure Arbeitsgrundlage und nur eine Übertragung, keine Auswertung.
 
 ## Dein Produkt
 
@@ -14,16 +13,15 @@ und nur eine Übertragung, keine Auswertung.
 
 **Benchmarks Wettbewerb** (Haftnotiz)
 - Viel Social-Media-Werbung
-- Setzen auf Werbung der Kunden auf Social Media ⚠ (Zeilenende teils verdeckt)
+- Setzen auf Werbung der Kunden auf Social Media (Zeilenende war teils verdeckt, bitte kurz gegenlesen)
 
-**Brand-Archetypen** – ausgelegt sind drei Karten: **Die Reine / Der Reine**, **Heldin / Held**,
-**Liebhaberin / Liebhaber**. Auf den Fotos ist keine Karte markiert. ⚠ Welcher Archetyp ist gewählt?
-(Der Zusatz in „Motivation“, „möchte gern Held“, deutet auf den Helden hin.)
+**Brand-Archetypen** – **alle drei ausgelegten Karten sind gewählt**: **Die Reine / Der Reine**,
+**Heldin / Held**, **Liebhaberin / Liebhaber**.
 
 ## Deine Kunden
 
 **Persona – 1. Fakten** (Haftnotiz, passend zu den Feldern Alter/Beruf/Einkommen/Familienstand/Wohnsituation)
-- 16–⚠ ?? (eine Zahl ist überschrieben, vermutlich 40) 
+- 16 bis unter 40 Jahre („u40“)
 - weiblich
 - lokal/regional
 - Schüler, Universität
@@ -35,24 +33,25 @@ und nur eine Übertragung, keine Auswertung.
 - viele Freunde, sozial aktiv
 - Social Media, Sport
 - Umwelt beschützen, vegan, Tierliebhaber
-- „möchtegern Held“ ⚠ (Lesart: möchte gern Held/Heldin)
+- „möchtegern Held“: gemeint sind Leute, die auf Instagram & Co. viel über Nachhaltigkeit reden,
+  aber im Alltag eigentlich gar nicht so leben (Selbstbild ≠ Verhalten)
 
 **Welchen Nutzen hat das Produkt?** (Consumer Benefit, Chips): **Gesundheit**, **Ansehen**
 
 **Welche Gefühle werden ausgelöst?** (Chips): **Stolz**, **Vertrauen**
 
-**Wie ist die Außenwirkung?** (Chips): **Trend**, **Nachhaltigkeit** ⚠ (bei „Nachhaltigkeit“ ist die Beschriftung angeschnitten)
+**Wie ist die Außenwirkung?** (Chips): **Trend**, **Nachhaltigkeit**
 
 **Touchpoints** – keine Markierung erkennbar.
 
 ## Lösungen
 
-Ausgelegt: Website, 3D-Visualisierung, Packaging, Printmedien, Fotografie, Text, Illustration.
-Auf den Fotos ist keine Auswahl markiert. ⚠ Welche Lösungen sind gewählt? (Aus „Worum geht es?“ ergibt sich Website/One-Pager.)
+**Alle sieben ausgelegten Karten sind gewählt:** Website, 3D-Visualisierung, Packaging, Printmedien,
+Fotografie, Text, Illustration.
 
 ## Tonalität (Design)
 
-- **Typografie** (Chip): bei **handmade** / **verspielt** ⚠ (Chip liegt zwischen beiden)
+- **Typografie** (Chip): **handmade**
 - **Farbigkeit** (Chips): **bunt** (Farbkreis) und **hell** (Helligkeitsskala)
 - **Visuals** (Chip): **illustrativ**
 - **Bildsprache** (Chip): **verspielt**
@@ -67,13 +66,13 @@ Auf den Fotos ist keine Auswahl markiert. ⚠ Welche Lösungen sind gewählt? (A
   - negatives Social-Media-Feedback
   - Untergehen → viel Konkurrenz?
   - Produktkosten zu teuer
-- **Timing** (Chip): Wasserfallmodell, ca. **Monat 2** ⚠ (Chip verdeckt die Zahl)
+- **Timing** (Chip): Wasserfallmodell; laut euch **unwichtig**
 - **Budget** (Chip): **10.000 €**
 - Abschlusskarten: „Ja! Wir freuen uns auf die Zusammenarbeit.“ / „Unbedingt!“
 
-## Beobachtungen für später (nur Hinweise, keine Entscheidung)
+## Hinweise für später (keine Entscheidung)
 
-- Persona-Notiz („Schüler, Universität“, 16–40, lokal/regional) und Beschreibung 1 („deutschlandweit
-  in Supermarktketten“) liegen auseinander: Entscheidung nötig, für wen die *Kampagne* gilt.
-- Alter 16–40 ist breit; die Aufgabe erlaubt ein bis zwei Personas.
+- Die Persona-Notiz oben war nur eine **erste Einschätzung** und muss nicht übernommen werden (von euch bestätigt).
+- Die Aufgabe erlaubt ein bis zwei Personas.
 - Euer Pitfall „Produktkosten zu teuer“ und der Chip „Ansehen“ sollten sich in Zielen/Copy wiederfinden lassen.
+- Die drei Archetypen (Reine, Held, Liebhaber) und der „Möchtegern-Held“ sind ein roter Faden, der von Zielgruppe bis Tonalität tragen kann.
