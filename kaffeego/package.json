@@ -1,0 +1,11 @@
+{
+  "name": "kaffeego-konzeption",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

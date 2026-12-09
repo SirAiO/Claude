@@ -1,36 +1,47 @@
-// Erzeugt ausgabe/Konzeption_Kaffeego.pdf aus konzept/index.html (A4) und prüft die Seitenzahl.
+// Erzeugt ausgabe/Konzeption_Kaffeego.pdf:
+//   Deckblatt (ohne Seitenzahl) + Inhalt/Quellen (Zählung ab 1, Kopfzeile als Overlay auf jeder Inhaltsseite).
+// Voraussetzung: `npm install` (pdf-lib, playwright) und ein Chromium (Playwright).
 import { createRequire } from 'node:module';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import fs from 'node:fs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
+const { PDFDocument } = require('pdf-lib');
 
 const root = path.dirname(fileURLToPath(import.meta.url));
-const src = path.join(root, 'konzept', 'index.html');
 const outDir = path.join(root, 'ausgabe');
 const out = path.join(outDir, 'Konzeption_Kaffeego.pdf');
 fs.mkdirSync(outDir, { recursive: true });
 
 const browser = await chromium.launch();
-const page = await browser.newPage();
-await page.goto(pathToFileURL(src).href, { waitUntil: 'load' });
-await page.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
+async function render(name, opts = {}) {
+  const page = await browser.newPage();
+  await page.goto(pathToFileURL(path.join(root, 'konzept', `${name}.html`)).href, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+  const buf = await page.pdf({ preferCSSPageSize: true, printBackground: true, ...opts });
+  await page.close();
+  return buf;
+}
+const [coverBytes, bodyBytes, headBytes] = [await render('deckblatt'), await render('inhalt'), await render('kopfzeile')];
 await browser.close();
 
-let pages = NaN;
-try {
-  const info = execFileSync('pdfinfo', [out]).toString();
-  pages = Number(/Pages:\s+(\d+)/.exec(info)?.[1]);
-} catch { /* poppler fehlt: Seitenzahl nicht prüfbar */ }
+const doc = await PDFDocument.create();
+const cover = await PDFDocument.load(coverBytes);
+const body = await PDFDocument.load(bodyBytes);
+const [head] = await doc.embedPdf(headBytes);
 
-console.log(`PDF: ${path.relative(root, out)}`);
-if (Number.isNaN(pages)) {
-  console.log('Seitenzahl nicht prüfbar (pdfinfo fehlt).');
-} else {
-  const text = pages - 1;
-  console.log(`Seiten gesamt: ${pages} (Deckblatt + ${text} Inhaltsseite(n))`);
-  if (text > 4) console.warn(`WARNUNG: ${text} Inhaltsseiten, erlaubt sind maximal 4 (ohne Bilder und Deckblatt).`);
+for (const p of await doc.copyPages(cover, cover.getPageIndices())) doc.addPage(p);
+const nBody = body.getPageCount();
+for (const p of await doc.copyPages(body, body.getPageIndices())) {
+  doc.addPage(p);
+  p.drawPage(head); // Kopfzeile über die Inhaltsseite legen
 }
+doc.setTitle('Kaffeego – Konzeption Werbekampagne');
+fs.writeFileSync(out, await doc.save());
+
+const nText = nBody - 1; // letzte Seite = Quellen
+console.log(`PDF: ${path.relative(root, out)}`);
+console.log(`Seiten gesamt: ${doc.getPageCount()} = Deckblatt + ${nText} Inhaltsseite(n) + Quellenseite`);
+if (nText > 4) console.warn(`WARNUNG: ${nText} Inhaltsseiten, erlaubt sind maximal 4 (ohne Bilder und Deckblatt).`);

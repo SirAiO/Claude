@@ -15,4 +15,6 @@ KI-generierte Inhalte sind **keine** Quellen. Fakten immer aus Primär-/Fachquel
 ## Bilder / Grafiken
 | Datei | Quelle / Urheber | Lizenz |
 |---|---|---|
-|   |   |   |
+| `konzept/assets/flasche.png` ([B1]) | KI-generiert, Google Gemini (V4 – Hydrogen); Datum und Prompt ergänzen | KI-generiert, eigene Nutzung |
+| `konzept/assets/bohne-*.svg` | eigene Grafik aus dem Figma | eigen |
+| `konzept/fonts/*` | Gluten und Inria Sans (Google Fonts via Fontsource) | SIL Open Font License 1.1 |

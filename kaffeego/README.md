@@ -19,12 +19,20 @@ Aufgabenstellung: `aufgabe/Konzeption_Kaffeego.pdf`
 ## PDF bauen
 
 ```bash
+npm install          # einmalig (pdf-lib)
 node build.mjs
 ```
 
-Voraussetzung: Node mit Playwright/Chromium (Seitenprüfung nutzt `pdfinfo`). Das Deckblatt zählt als Seite 1, trägt aber keine Nummer. Das Skript meldet die Gesamtseitenzahl
-und warnt, wenn mehr als 1 Deckblatt + 4 Textseiten entstehen. Bilder zählen laut
-Aufgabe nicht mit, Bildseiten also separat prüfen.
+Voraussetzung: Node, Playwright mit Chromium (`npm i -D playwright && npx playwright install chromium`, falls noch nicht vorhanden).
+Das Skript setzt Deckblatt (`konzept/deckblatt.html`), Inhalt + Quellen (`konzept/inhalt.html`) und die
+Kopfzeile (`konzept/kopfzeile.html`, Overlay auf jeder Inhaltsseite) zu `ausgabe/Konzeption_Kaffeego.pdf`
+zusammen, zählt die Seiten ab dem ersten Inhaltsblatt und warnt bei mehr als 4 Inhaltsseiten.
+Bilder zählen laut Aufgabe nicht mit, Bildseiten also separat prüfen.
+
+Design-Quelle: Figma „Vorlage Style Tile“, Seite „Konzeption (NICHT FERTIG)“. Übernommen sind
+Hintergrund `#f1e5cb`, Text `#4d3d2d`, Grün `#c3cea1`, Schriften **Gluten** (Überschriften, Seitenzahl) und
+**Inria Sans** (Text), jeweils lokal in `konzept/fonts/` (OFL-Lizenz liegt dabei). Das Flaschenbild `[B1]` ist
+laut Figma KI-generiert (siehe `ki-protokoll.md`).
 
 ## Arbeitsablauf
 
