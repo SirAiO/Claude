@@ -1,0 +1,40 @@
+/* A4, ruhige Lesetypografie. Farben/Schrift später an die Marke Kaffeego anpassen. */
+:root {
+  --ink: #2b2220;
+  --accent: #7a3e1d;      /* Platzhalter: Kaffeebraun */
+  --muted: #7d6e66;
+  --rule: #d9cfc8;
+}
+
+@page { size: A4; margin: 25mm 22mm 25mm 25mm; }
+@page cover { margin: 0; }
+@page body {
+  margin: 25mm 22mm 28mm 25mm;
+  @bottom-center { content: counter(page); font: 9.5pt "Liberation Sans", Arial, sans-serif; color: var(--muted); }
+}
+
+* { box-sizing: border-box; }
+html { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 11pt; line-height: 1.45; color: var(--ink); }
+body { margin: 0; }
+
+h1, h2, h3 { font-family: "Liberation Sans", Arial, sans-serif; color: var(--accent); line-height: 1.2; break-after: avoid; }
+h2 { font-size: 15pt; margin: 0 0 3mm; padding-bottom: 1.5mm; border-bottom: 1.2pt solid var(--rule); }
+h3 { font-size: 11.5pt; margin: 5mm 0 1.5mm; }
+p { margin: 0 0 3mm; text-align: left; hyphens: auto; orphans: 3; widows: 3; }
+ul { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1mm; }
+section { margin-bottom: 8mm; }
+
+/* Deckblatt */
+.cover { page: cover; height: 297mm; padding: 40mm 25mm 30mm; display: flex; flex-direction: column; justify-content: space-between; background: #faf6f2; break-after: page; }
+.cover .kicker { font: 600 11pt "Liberation Sans", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.cover h1 { font-size: 40pt; margin: 6mm 0 4mm; color: var(--accent); }
+.cover .sub { font-size: 15pt; max-width: 120mm; }
+.cover .meta { font: 10.5pt/1.6 "Liberation Sans", Arial, sans-serif; color: var(--muted); border-top: 1.2pt solid var(--rule); padding-top: 5mm; }
+
+/* Inhalt (zählt ab hier als Seite 1) */
+.body { page: body; counter-reset: page 1; }
+
+.todo { color: var(--muted); font-style: italic; }
+.fn { font: 8.5pt/1.35 "Liberation Sans", Arial, sans-serif; color: var(--muted); border-top: .6pt solid var(--rule); padding-top: 2mm; margin-top: 6mm; }
+.pagebreak { break-before: page; }

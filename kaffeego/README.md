@@ -1,0 +1,46 @@
+# Kaffeego – Konzeption Werbekampagne
+
+Partnerarbeit, Abgabe als **PDF in Moodle** (Termin: nach Absprache).
+Aufgabenstellung: `aufgabe/Konzeption_Kaffeego.pdf`
+
+## Struktur
+
+| Pfad | Zweck |
+|---|---|
+| `aufgabe/` | Original-Aufgabenstellung + Checkliste (`anforderungen.md`) |
+| `notizen/` | Eigene Arbeitsnotizen je Schwerpunkt (Leitfragen, noch ohne Inhalt) |
+| `konzept/index.html`, `konzept/style.css` | Das eigentliche Dokument (A4, Deckblatt + 4 Textseiten) |
+| `bilder/` | Logos, Fotos, Personas-Porträts, Grafiken (nur eigene oder lizenzfreie, Quelle notieren) |
+| `ki-protokoll.md` | Pflicht-Dokumentation jeder KI-Nutzung |
+| `quellen.md` | Alle Quellen, aus denen später das Quellenverzeichnis entsteht |
+| `build.mjs` | Erzeugt das PDF und prüft die Seitenzahl |
+| `ausgabe/` | Fertiges PDF (`Konzeption_Kaffeego.pdf`) |
+
+## PDF bauen
+
+```bash
+node build.mjs
+```
+
+Voraussetzung: Node mit Playwright/Chromium (Seitenprüfung nutzt `pdfinfo`). Das Deckblatt zählt als Seite 1, trägt aber keine Nummer. Das Skript meldet die Gesamtseitenzahl
+und warnt, wenn mehr als 1 Deckblatt + 4 Textseiten entstehen. Bilder zählen laut
+Aufgabe nicht mit, Bildseiten also separat prüfen.
+
+## Arbeitsablauf
+
+1. **Situationsbeschreibung** zu Kaffeego in `notizen/00-situation.md` ablegen. Sie steht
+   *nicht* im PDF der Aufgabe und ist die Grundlage für alles Weitere.
+2. Reihenfolge der Notizen: Situation → Ziele → Zielgruppe → Copy-Strategie. Jedes Kapitel
+   baut auf dem vorherigen auf („runde Sache“).
+3. Texte selbst schreiben, KI nur als Hilfsmittel, jede Nutzung sofort in `ki-protokoll.md` eintragen.
+4. `node build.mjs`, PDF auf A4 ansehen, Rechtschreibung prüfen.
+
+## Bewertungsgewichte (Fokus entsprechend setzen)
+
+Zielgruppen **40 %** · Ziele **25 %** · Copy-Strategie **20 %** · Gesamteindruck **10 %** · Form **5 %**
+
+## Regeln zur KI-Nutzung (Kurzfassung)
+
+- Verboten: überwiegende Texterstellung ganzer Kapitel durch KI; KI-Inhalte als Primärquelle zitieren.
+- Pflicht: Nachweis im Text (Fußnote/Hinweis) mit Modellname + Version, Anbieter, Datum, Prompt/Art der Anwendung.
+- Wird mehr KI genutzt als angegeben, entfällt eine positive Bewertung.
