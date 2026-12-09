@@ -7,7 +7,7 @@ Aufgabenstellung: `aufgabe/Konzeption_Kaffeego.pdf`
 
 | Pfad | Zweck |
 |---|---|
-| `aufgabe/` | Original-Aufgabenstellung, Checkliste (`anforderungen.md`), Fotos eures Briefings (`briefing-fotos/`) |
+| `aufgabe/` | Original-Aufgabenstellung, Kundeninformation (PDF), Checkliste (`anforderungen.md`), Fotos eures Briefings (`briefing-fotos/`) |
 | `notizen/` | Eigene Arbeitsnotizen je Schwerpunkt (Leitfragen, noch ohne Inhalt) |
 | `konzept/index.html`, `konzept/style.css` | Das eigentliche Dokument (A4, Deckblatt + 4 Textseiten) |
 | `bilder/` | Logos, Fotos, Personas-Porträts, Grafiken (nur eigene oder lizenzfreie, Quelle notieren) |

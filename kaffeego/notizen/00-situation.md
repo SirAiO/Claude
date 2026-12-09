@@ -1,13 +1,15 @@
 # 00 – Situationsbeschreibung Kaffeego
 
-Wortlaut wie von euch geliefert (nur Trennstriche aus dem PDF-Zeilenumbruch entfernt).
-Quelle: Aufgabenunterlagen zur Konzeption, zwei Beschreibungen.
+Wortlaut wie geliefert (nur Silbentrennung aus dem PDF-Zeilenumbruch entfernt).
+Quellen: `aufgabe/Kundeninformation_Kaffeego.pdf` (allgemeine Kundeninformation und Briefing,
+Julius-Wegeler-Schule) sowie die Beschreibung der Kampagne aus den Aufgabenunterlagen.
 
-## Beschreibung 1 (Unternehmen)
+## Beschreibung 1: Kundeninformation und Briefing „Kaffeego“ (allgemein)
 
-Das Start-Up Unternehmen „Kaffeego“ aus **Lahnstein** verbindet das moderne Lifestyle-Gefühl
-großer Coffee-Shop-Ketten mit **Nachhaltigkeit und veganer Vielfalt**.
-Kaffeego hat aktuell unter anderem folgende Produkte im Angebot:
+Kaffeego ist ein Startup-Unternehmen aus **Lahnstein**, das bisher für den **lokalen Markt**
+ausgefallene Kaffeekreationen angeboten hat. Die Produkte von Kaffeego verbinden das moderne
+Lifestyle-Gefühl großer Coffee-Shop-Ketten mit **Nachhaltigkeit und veganer Vielfalt**. Kaffeego hat
+aktuell unter anderem folgende Produkte im Angebot:
 
 - **Cold Brews:** Sie werden mit kaltem Wasser hergestellt und enthalten bis zu 67 % weniger
   Säure und Bitterstoffe als heiß gebrühter Kaffee.
@@ -16,10 +18,21 @@ Kaffeego hat aktuell unter anderem folgende Produkte im Angebot:
 - **Funktionelle Kaffeemixe** in den verschiedensten Geschmacksrichtungen in Pulverform,
   die man selbst aufgießen muss.
 
-Das Unternehmen hat sich das Ziel gesetzt, seine Produkte auch **deutschlandweit in den üblichen
-Supermarktketten** zu vertreiben und benötigt dazu folgende Unterstützung:
+Ein zentraler Pfeiler ist die **gelebte Vielfalt veganer Angebote**: Alle Milchkaffee-Produkte sind
+von Grund auf als rein pflanzliche Varianten mit **Hafer-, Mandel- oder Sojamilch** konzipiert. Damit
+positioniert sich die Marke als **die moderne, vegane Alternative** auf dem Markt und setzt
+ausschließlich auf **zertifizierte Bioqualität**. Aus diesem Grund bewegt sich Kaffeego im
+**mittleren bis gehobenen Preissegment**.
 
-> Hier endet die Beschreibung. Es folgt kein weiterer Satz (von euch bestätigt); die zweite Beschreibung liefert die konkrete Aufgabe.
+Viele Produkte bietet Kaffeego in **Pfand-Glasflaschen** an, wo das nicht praktikabel ist, werden
+möglichst gut recyclebare Verpackungsmaterialien eingesetzt. Kaffeego hat sich das Ziel gesetzt, seine
+Produkte **zukünftig deutschlandweit in den üblichen Supermarktketten** zu vertreiben. Deshalb haben
+sie einen **Investor** mit ins Boot genommen, um die nötigen finanziellen Mittel aufbringen zu können.
+
+So muss die **Produktion aufgestockt** und die **bestehende Marketingstrategie überarbeitet** werden,
+das **Corporate Design steht auf dem Prüfstand**, verschiedene **Printmedien**, das **Redesign der
+Website** und die **Produktion von Werbevideos** sind weitere Herausforderungen, denen sich Kaffeego
+stellen muss.
 
 ## Beschreibung 2 (Kampagne)
 
@@ -35,19 +48,26 @@ Sie hat nur ein Ziel: **neugierig machen, die Linie vorstellen und zum Weitererz
 
 | Thema | Angabe |
 |---|---|
-| Unternehmen | Start-up, Lahnstein |
+| Unternehmen | Start-up, Lahnstein; bisher nur lokaler Markt |
 | Markenwerte | Lifestyle-Gefühl großer Coffee-Shop-Ketten, Nachhaltigkeit, vegane Vielfalt |
-| Unternehmensziel (langfristig) | Vertrieb deutschlandweit in üblichen Supermarktketten |
+| Positionierung | „die moderne, vegane Alternative“, ausschließlich zertifizierte Bioqualität |
+| Preissegment | mittel bis gehoben |
+| Sortiment | Cold Brews · Kaffeekreationen (z. B. verzehrfertige Lattes, Ube-Kaffee) · funktionelle Kaffeemixe (Pulver) |
+| Milchalternativen | Hafer, Mandel, Soja (alle Milchkaffee-Produkte rein pflanzlich) |
+| Verpackung | viele Produkte in Pfand-Glasflaschen, sonst gut recyclebar |
+| Unternehmensziel (zukünftig) | deutschlandweiter Vertrieb in üblichen Supermarktketten |
+| Finanzierung | Investor an Bord |
+| Anstehende Aufgaben (Gesamtprojekt) | Produktion aufstocken, Marketingstrategie überarbeiten, Corporate Design auf dem Prüfstand, Printmedien, Website-Redesign, Werbevideos |
 | Kampagnenprodukt | „Cold Brew Oat“, 3 vegane Bio-Cold-Brews, Pfand-Glasflasche |
 | Kampagnenformat | eigenständiger One-Pager, Aufruf per QR-Code auf dem Flaschenetikett |
 | Einstiegspunkt der Zielgruppe | Supermarktregal → QR-Code → Seite |
-| Ausdrücklich *nicht* | Ersatz der Unternehmenswebsite, neues Corporate Design |
+| Ausdrücklich *nicht* (Kampagnenseite) | Ersatz der Unternehmenswebsite, neues Corporate Design |
 | Einziges Seitenziel | neugierig machen · Linie vorstellen · zum Weitererzählen anregen |
-| Produktvorteil (Beschreibung 1) | Cold Brew: bis zu 67 % weniger Säure und Bitterstoffe |
+| Produktvorteil Cold Brew | bis zu 67 % weniger Säure und Bitterstoffe als heiß gebrühter Kaffee |
 
 ## Offene Punkte / zu klären
 
-- Quelle/Beleg der Angabe „bis zu 67 % weniger Säure“ für das Quellenverzeichnis.
-- Existiert schon ein Kaffeego-Corporate-Design (Farben, Logo, Schrift)? Ist es im Unterricht
-  gegeben? Es soll ja übernommen werden, nicht neu entwickelt.
+- Beleg der Angabe „bis zu 67 % weniger Säure“ für das Quellenverzeichnis (Kundeninformation reicht als Quelle? Lehrkraft fragen).
+- Das Corporate Design „steht auf dem Prüfstand“ (Beschreibung 1), die Kampagnenseite soll aber **kein neues**
+  verlangen (Beschreibung 2). Heißt: das bestehende CD wird für die Seite genutzt. Ist es euch vorgegeben? (Figma-Link)
 - Budget laut Briefing-Karte: 10.000 € (siehe `00b-briefing-karten.md`); Timing ist laut euch unwichtig.
