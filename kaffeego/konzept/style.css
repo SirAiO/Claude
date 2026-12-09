@@ -52,7 +52,7 @@ li { margin-bottom: 1mm; }
 a { color: inherit; }
 
 .quellen { break-before: page; }
-.quellen p { font-size: 11pt; margin-bottom: 2mm; }
+.quellen p { font-size: 11pt; margin-bottom: 2mm; break-inside: avoid; }  /* beliebig viele Quellen, Seitenzahl läuft weiter */
 .todo { color: var(--ink-soft); font-style: italic; }
 
 

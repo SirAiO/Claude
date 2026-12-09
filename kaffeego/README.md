@@ -27,6 +27,8 @@ Voraussetzung: Node, Playwright mit Chromium (`npm i -D playwright && npx playwr
 Das Skript setzt Deckblatt (`konzept/deckblatt.html`), Inhalt + Quellen (`konzept/inhalt.html`) und die
 Kopfzeile (`konzept/kopfzeile.html`, Overlay auf jeder Inhaltsseite) zu `ausgabe/Konzeption_Kaffeego.pdf`
 zusammen, zählt die Seiten ab dem ersten Inhaltsblatt und warnt bei mehr als 4 Inhaltsseiten.
+Die Quellenseite(n) („A4 - x“ im Figma) stehen immer am Ende; ihre Anzahl ist offen (beliebig viele Quellen, die
+Seitenzahl läuft weiter) und zählt nicht zu den 4 Inhaltsseiten.
 Bilder zählen laut Aufgabe nicht mit, Bildseiten also separat prüfen.
 
 Design-Quelle: Figma „Vorlage Style Tile“, Seite „Konzeption (NICHT FERTIG)“. Übernommen sind
