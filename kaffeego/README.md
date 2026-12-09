@@ -7,7 +7,7 @@ Aufgabenstellung: `aufgabe/Konzeption_Kaffeego.pdf`
 
 | Pfad | Zweck |
 |---|---|
-| `aufgabe/` | Original-Aufgabenstellung + Checkliste (`anforderungen.md`) |
+| `aufgabe/` | Original-Aufgabenstellung, Checkliste (`anforderungen.md`), Fotos eures Briefings (`briefing-fotos/`) |
 | `notizen/` | Eigene Arbeitsnotizen je Schwerpunkt (Leitfragen, noch ohne Inhalt) |
 | `konzept/index.html`, `konzept/style.css` | Das eigentliche Dokument (A4, Deckblatt + 4 Textseiten) |
 | `bilder/` | Logos, Fotos, Personas-Porträts, Grafiken (nur eigene oder lizenzfreie, Quelle notieren) |
@@ -28,8 +28,8 @@ Aufgabe nicht mit, Bildseiten also separat prüfen.
 
 ## Arbeitsablauf
 
-1. **Situationsbeschreibung** zu Kaffeego in `notizen/00-situation.md` ablegen. Sie steht
-   *nicht* im PDF der Aufgabe und ist die Grundlage für alles Weitere.
+1. **Situationsbeschreibung** liegt in `notizen/00-situation.md`, euer Karten-Briefing in `notizen/00b-briefing-karten.md`
+   (⚠-Stellen gegenprüfen, Schluss von Beschreibung 1 fehlt noch).
 2. Reihenfolge der Notizen: Situation → Ziele → Zielgruppe → Copy-Strategie. Jedes Kapitel
    baut auf dem vorherigen auf („runde Sache“).
 3. Texte selbst schreiben, KI nur als Hilfsmittel, jede Nutzung sofort in `ki-protokoll.md` eintragen.
