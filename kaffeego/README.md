@@ -40,15 +40,19 @@ laut Figma KI-generiert (siehe `ki-protokoll.md`).
    (von euch geprüft und korrigiert).
 2. Reihenfolge der Notizen: Situation → Ziele → Zielgruppe → Copy-Strategie. Jedes Kapitel
    baut auf dem vorherigen auf („runde Sache“).
-3. Texte selbst schreiben, KI nur als Hilfsmittel, jede Nutzung sofort in `ki-protokoll.md` eintragen.
+3. Texte dürfen mit KI geschrieben werden (Regel der Lehrkraft). Prompts für Bilder und wichtige Bestandteile sofort in `ki-protokoll.md` (Tabelle B) eintragen.
 4. `node build.mjs`, PDF auf A4 ansehen, Rechtschreibung prüfen.
 
 ## Bewertungsgewichte (Fokus entsprechend setzen)
 
 Zielgruppen **40 %** · Ziele **25 %** · Copy-Strategie **20 %** · Gesamteindruck **10 %** · Form **5 %**
 
-## Regeln zur KI-Nutzung (Kurzfassung)
+## Regeln zur KI-Nutzung (aktualisiert nach Rückmeldung der Lehrkraft)
 
-- Verboten: überwiegende Texterstellung ganzer Kapitel durch KI; KI-Inhalte als Primärquelle zitieren.
-- Pflicht: Nachweis im Text (Fußnote/Hinweis) mit Modellname + Version, Anbieter, Datum, Prompt/Art der Anwendung.
-- Wird mehr KI genutzt als angegeben, entfällt eine positive Bewertung.
+- **Erlaubt:** KI darf die Texte schreiben. Die Prompts der Fließtexte müssen nicht dokumentiert werden.
+- **Pflicht:** Für **Bilder** und **wichtige Bestandteile** (bei uns vorsorglich: Personas, Slogan/Kernbotschaft,
+  Copy-Strategie-Kern, Grafiken) wird der **vollständige Prompt** dokumentiert, mit Modell + Version, Anbieter, Datum
+  (`ki-protokoll.md`, Tabelle B, und Verweis auf der Quellenseite).
+- **Weiterhin:** KI-Inhalte sind keine zitierfähige Primärquelle. Zahlen und Fakten mit echten Quellen belegen.
+- Die ursprüngliche Aufgabe verbot überwiegendes KI-Schreiben. Die Lockerung stammt aus einer mündlichen/neuen
+  Auskunft: **schriftlich bestätigen lassen** (z. B. Moodle-Nachricht), falls die Aufgabenstellung nicht angepasst wird.

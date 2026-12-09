@@ -20,12 +20,15 @@
 - [ ] Quellenangaben, falls erforderlich
 - [ ] Ansprechende Form, einladender Schreibstil (Adressat: die Betreiber von Kaffeego)
 
-## KI-Nutzung
-- [ ] Kein Ghostwriting ganzer Kapitel
-- [ ] Keine KI-Inhalte als zitierfähige Primärquelle
-- [ ] Jede KI-Nutzung im Text belegt (Fußnote/Endnote/Hinweis)
-- [ ] Beleg enthält: Modellname + Version, Anbieter, Abrufdatum, Prompt bzw. Art der Anwendung
-- [ ] `ki-protokoll.md` vollständig und deckungsgleich mit den Belegen im PDF
+## KI-Nutzung (Stand: neue Info der Lehrkraft, 2026-12-09)
+- [ ] KI darf die Texte schreiben (Lockerung gegenüber der Aufgabenstellung; schriftlich bestätigen lassen)
+- [ ] Prompts der Fließtexte müssen **nicht** dokumentiert werden
+- [ ] Prompts für **Bilder und wichtige Bestandteile** sind dokumentiert (`ki-protokoll.md`, Tabelle B)
+- [ ] Keine KI-Inhalte als zitierfähige Primärquelle; Fakten/Zahlen mit echten Quellen belegt
+- [ ] Beleg im Konzept: Modell + Version, Anbieter, Datum (bei Bildern zusätzlich der Prompt)
+- [ ] Quellenseite nennt alle KI-Bilder (z. B. [B1]) mit Verweis auf den Prompt
+
+~~Ursprünglich: kein Ghostwriting ganzer Kapitel, Nachweis jeder Nutzung im Text mit Prompt. Durch die neue Info ersetzt.~~
 
 ## Abgabe
 - [ ] PDF, Upload in Moodle
