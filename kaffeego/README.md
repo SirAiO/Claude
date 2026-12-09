@@ -31,6 +31,8 @@ Die Quellenseite(n) („A4 - x“ im Figma) stehen immer am Ende; ihre Anzahl is
 Seitenzahl läuft weiter) und zählt nicht zu den 4 Inhaltsseiten.
 Bilder zählen laut Aufgabe nicht mit, Bildseiten also separat prüfen.
 
+Hinweis: Änderungen, die ihr im Figma macht, werden **nicht** automatisch ins PDF/Repo übernommen (Wunsch). Der Style Tile (Seite „Style Tile“) ist in `notizen/04-style-tile.md` festgehalten.
+
 Design-Quelle: Figma „Vorlage Style Tile“, Seite „Konzeption (NICHT FERTIG)“. Übernommen sind
 Hintergrund `#f1e5cb`, Text `#4d3d2d`, Grün `#c3cea1`, Schriften **Gluten** (Überschriften, Seitenzahl) und
 **Inria Sans** (Text), jeweils lokal in `konzept/fonts/` (OFL-Lizenz liegt dabei). Das Flaschenbild `[B1]` ist
